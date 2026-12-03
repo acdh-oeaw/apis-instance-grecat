@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+{% if object %}
+{{ object }}
+{% else %}
+GreCat: Greek Catholic Elite Formation in Vienna (1775–1918)
+{% endif %}
+{% endblock title %}
+
+
+{% block content %}
+{% block introduction %}
+{% include "apis_ontology/splash.html" %}
+{% endblock introduction %}
+{% endblock content%}

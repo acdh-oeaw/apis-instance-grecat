@@ -1,0 +1,10 @@
+[project]
+name = "apis-instance-grecat"
+version = "0.1.0"
+description = "APIS instance for Greek Catholic Elite Formation in Vienna (1775–1918). Persons, Networks and Ecclesial Identities in the Habsburg Empire"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "apis-acdhch-default-settings==2.25.0",
+    "apis-core-rdf==0.76.0",
+]
